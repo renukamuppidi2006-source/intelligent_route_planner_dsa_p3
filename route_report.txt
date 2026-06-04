@@ -1,0 +1,17 @@
+
+INTELLIGENT ROUTE PLANNER REPORT
+
+Source      : A
+Destination : F
+
+Path:
+A -> B -> D -> E -> F
+
+Distance:
+14
+
+Stops:
+5
+
+Algorithm:
+Dijkstra
